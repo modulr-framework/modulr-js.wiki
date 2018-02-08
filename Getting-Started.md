@@ -13,9 +13,9 @@ The latest stable release will always be tagged, found on [[Home]].
 
 When just starting, this is a recommended folder structure for creating a package of your application.
 
-Demo @ [https://github.com/mitzerh/ModulR/tree/master/demo/js/basic](https://github.com/mitzerh/ModulR/tree/master/demo/js/basic):
+Demo @ [https://github.com/modulr-framework/modulr-js/tree/master/demo/js/basic](https://github.com/modulr-framework/modulr-js/tree/master/demo/js/basic):
 
-![](https://github.com/mitzerh/ModulR/blob/master/img/basic-folder-structure.png)
+![](https://github.com/modulr-framework/modulr-js/blob/master/img/basic-folder-structure.png)
 
 ```
 basic/
@@ -24,11 +24,11 @@ basic/
          + modules/
          - main.js         			   
      - bootstrap.js         
-``` 
+```
 
-Check out the `demo/js/package` for an example of creating multiple packages @ [https://github.com/mitzerh/ModulR/tree/master/demo/js/package](https://github.com/mitzerh/ModulR/tree/master/demo/js/package):
+Check out the `demo/js/package` for an example of creating multiple packages @ [https://github.com/modulr-framework/modulr-js/tree/master/demo/js/package](https://github.com/modulr-framework/modulr-js/tree/master/demo/js/package):
 
-![](https://github.com/mitzerh/ModulR/blob/master/img/multiple-packages-structure.png)
+![](https://github.com/modulr-framework/modulr-js/blob/master/img/multiple-packages-structure.png)
 
 From this demo sample, there are 3 separate packages: `globals`, `plugins`, and `site`.
 

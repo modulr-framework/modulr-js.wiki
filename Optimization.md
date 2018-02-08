@@ -2,7 +2,7 @@
 
 There is no need for a specific optimizer script. You can simply use any of your concat or aggregation build processes. 
 
-An example concat process from this author's generated aggregates in the [demo](https://github.com/mitzerh/ModulR/tree/master/demo/js/aggregate), is using GruntJS `grunt-contrib-concat`:
+An example concat process from this author's generated aggregates in the [demo](https://github.com/modulr-framework/modulr-js/tree/master/demo/js/aggregate), is using GruntJS `grunt-contrib-concat`:
 
 ```js
 concat: {
@@ -30,7 +30,7 @@ concat: {
 }
 ```
 
-And when you check the `script` includes for example on the demo file [https://github.com/mitzerh/ModulR/blob/master/demo/index.package.prod.html](https://github.com/mitzerh/ModulR/blob/master/demo/index.package.prod.html):
+And when you check the `script` includes for example on the demo file [https://github.com/modulr-framework/modulr-js/blob/master/demo/index.package.prod.html](https://github.com/modulr-framework/modulr-js/blob/master/demo/index.package.prod.html):
 
 ```html
 <!DOCTYPE html>
