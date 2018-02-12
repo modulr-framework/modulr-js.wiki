@@ -15,33 +15,33 @@ Documenting official stable release builds here.
 - **v1.2.4**
   - release date: 09/07/2017
   - enhancement: Set custom global cache conditions
-  - wiki documentation @ [`Modulr.setGlobalCacheCond()`](//github.com/modulr-framework/modulr-js-js/wiki/Helpers#modulrsetglobalcachecond)
+  - wiki documentation @ [`Modulr.setGlobalCacheCond()`](https://github.com/modulr-framework/modulr-js/wiki/Helpers#modulrsetglobalcachecond)
   -   
 - **v1.2.3**
-  - never made it to an official master release. was used to test [`Modulr.setGlobalCacheCond()`](//github.com/modulr-framework/modulr-js-js/wiki/Helpers#modulrsetglobalcachecond) and was quickly patched for updates at `v1.2.4`
+  - never made it to an official master release. was used to test [`Modulr.setGlobalCacheCond()`](https://github.com/modulr-framework/modulr-js/wiki/Helpers#modulrsetglobalcachecond) and was quickly patched for updates at `v1.2.4`
 
 - **v1.2.2**
   - release date: 02/28/2017
-  - update: Allow for multiple `masterFile` [#51](//github.com/modulr-framework/modulr-js-js/pull/51)
-  - enhancement: Set a global Parameter variable: [#46](//github.com/modulr-framework/modulr-js-js/issues/46), [#52](//github.com/modulr-framework/modulr-js-js/pull/52)
-  - wiki documentation @ [`Modulr.setGlobalCacheParam()`](//github.com/modulr-framework/modulr-js-js/wiki/Helpers#modulrsetglobalcacheparamstring_value)
-  - wiki documentation @ [`Modulr.getGlobalCacheParam()`](//github.com/modulr-framework/modulr-js-js/wiki/Helpers#modulrgetglobalcacheparam)
+  - update: Allow for multiple `masterFile` [#51](https://github.com/mitzerh/modulr-js/pull/51)
+  - enhancement: Set a global Parameter variable: [#46](https://github.com/mitzerh/modulr-js/pull/46), [#52](https://github.com/mitzerh/modulr-js/pull/52)
+  - wiki documentation @ [`Modulr.setGlobalCacheParam()`](//github.com/modulr-framework/modulr-js/wiki/Helpers#modulrsetglobalcacheparamstring_value)
+  - wiki documentation @ [`Modulr.getGlobalCacheParam()`](//github.com/modulr-framework/modulr-js/wiki/Helpers#modulrgetglobalcacheparam)
 
 - **v1.2.1**
   - release date: 02/22/2017
-  - update: **loadPackageList()** Instance function @ [#47](//github.com/modulr-framework/modulr-js-js/pull/47)
-  - update: return require argument to **loadPackageList()** callback [#48](//github.com/modulr-framework/modulr-js-js/pull/48)
-  - hotfix: Instances have **loadPackage()** [#49](//github.com/modulr-framework/modulr-js-js/pull/48)
-  - [Documentation @ Helper](//github.com/modulr-framework/modulr-js-js/wiki/Helpers#instanceloadpackagepackages-callback)
+  - update: **loadPackageList()** Instance function @ [#47](//github.com/mitzerh/modulr-js/pull/47)
+  - update: return require argument to **loadPackageList()** callback [#48](//github.com/mitzerh/modulr-js/pull/48)
+  - hotfix: Instances have **loadPackage()** [#49](//github.com/mitzerh/modulr-js/pull/48)
+  - [Documentation @ Helper](//github.com/modulr-framework/modulr-js/wiki/Helpers#instanceloadpackagepackages-callback)
 - **v1.2.0**
   - release date: 02/14/2017
-  - instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/modulr-framework/modulr-js-js/pull/44)
-  - Fix: shim exports object traversing @ [#45](//github.com/modulr-framework/modulr-js-js/pull/45)
+  - instantiating already defined packages will no longer throw an error, but will just return the package, ignoring any config changes @ [#44](//github.com/mitzerh/modulr-js/pull/44)
+  - Fix: shim exports object traversing @ [#45](//github.com/mitzerh/modulr-js/pull/45)
 
 - **v1.1.0**
   - release date: 07/06/2016
-  - enhancement: [Add browser cache buster string](https://github.com/modulr-framework/modulr-js-js/issues/43)
-  - wiki documentation @ [`cacheParam`](https://github.com/modulr-framework/modulr-js-js/wiki/Configuration#cacheparam)
+  - enhancement: [Add browser cache buster string](https://github.com/mitzerh/modulr-js/issues/43)
+  - wiki documentation @ [`cacheParam`](https://github.com/modulr-framework/modulr-js/wiki/Configuration#cacheparam)
 
 - **v1.0.0**
   - release date: 07/06/2016
@@ -55,7 +55,7 @@ After more than a year since first production release and application in a high 
 
 - **v0.7.1.1 / v0.6.3.1**
   - release date: 07/06/2016
-  - bugfix: [Pull Request #37](https://github.com/modulr-framework/modulr-js-js/pull/37)
+  - bugfix: [Pull Request #37](https://github.com/mitzerh/modulr-js/pull/37)
 
 - **v0.7.1 / v0.6.2**
   - release date: 01/26/2016
