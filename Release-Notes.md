@@ -2,6 +2,11 @@
 
 Documenting official stable release builds here.
 
+- **v1.3.0**
+  - release date: 02/12/2018
+  - added: require().then()
+  - documentation: To Follow
+
 - **v1.2.5**
   - release date: 11/28/2017
   - enhancement: custom execution
