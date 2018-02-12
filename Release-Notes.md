@@ -10,7 +10,7 @@ Documenting official stable release builds here.
 - **v1.2.5**
   - release date: 11/28/2017
   - enhancement: custom execution
-  - documentation: [`Modulr. setExecuteListener()`](https://github.com/modulr-framework/modulr-js-js/wiki/Helpers#modulrsetexecutelistener)
+  - documentation: [`Modulr. setExecuteListener()`](https://github.com/modulr-framework/modulr-js/wiki/Helpers#modulrsetexecutelistener)
 
 - **v1.2.4**
   - release date: 09/07/2017
