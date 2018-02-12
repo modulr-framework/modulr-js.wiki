@@ -1,10 +1,10 @@
 # Modul R
 
-**Latest Stabe/Release version `v1.2.5`:** [`modulr.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js-js/master/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js-js/master/js/modulr.min.js) | [[Release Notes]]
+**Latest Stabe/Release version `v1.2.5`:** [`modulr.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.min.js) | [[Release Notes]]
 
 
 
-A browser Javascript asynchronous module definition framework loosely based on the principles of [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD) and similar in configuration and application to [RequireJS](http://requirejs.org/) for JS code dependency management. 
+A browser Javascript asynchronous module definition framework loosely based on the principles of [AMDJS](https://github.com/amdjs/amdjs-api/wiki/AMD) and similar in configuration and application to [RequireJS](http://requirejs.org/) for JS code dependency management.
 
 ## Differences from AMDJS
 
@@ -23,7 +23,7 @@ A quick rundown of the differences of **Modul R** based on the AMDJS documentati
 
 **Modul R introduces the concept of packaged instances.** Packaged instances are independent, but can communicate with other packages. Modules/instances don't need to be on the same aggregated/optimized files. Applications, especially large-scale implementations that requires to split application architecture in multiple files, can benefit from this.
 
-A large-scale development implementation example, is where one development would have to maintain multiple sites which share global/shared files, site/channel files, and template specific files. 
+A large-scale development implementation example, is where one development would have to maintain multiple sites which share global/shared files, site/channel files, and template specific files.
 
 Example:
 
@@ -38,8 +38,8 @@ Example:
 
 > **Why do you have to separate files? Can you just aggregate them all like how r.js does it for RequireJS?**
 > One of the very important reasons why, is CDN delivery. As with all very high traffic sites,
->  caching is critical. In separating files, it can ensure that updates to code can propagate 
->  consistently in the CDN network. Multiple files mitigate the risk of site-wide issues in an 
+>  caching is critical. In separating files, it can ensure that updates to code can propagate
+>  consistently in the CDN network. Multiple files mitigate the risk of site-wide issues in an
 >  unlikely event of bad code deployments.
 
 
@@ -52,7 +52,7 @@ var GlobalPackage = Modulr.config({
 	instance: "globalScripts",		
 	// your cdn domain, different from your website domain
 	baseDomain: "//cdn.hbm.com",
-		
+
 	. . .
 });
 ```
@@ -66,7 +66,7 @@ Not a fan, it's a matter of preference. And just like how the author was put off
 
 The very particular use-case that the author have found to be a limitation of what he wanted to do in RequireJS, which is the main reason why **Modul R** was created, is creating multiple applications in different optimized/aggregated files, and the interaction between applications.
 
-Also, RequireJS has too much configuration, and a lot of case-specific setup that isn't really needed for the website the author is currently architecting. 
+Also, RequireJS has too much configuration, and a lot of case-specific setup that isn't really needed for the website the author is currently architecting.
 
 The needs:
 
@@ -85,5 +85,3 @@ This flavor of **AMD** may not be your cup of tea, but the author feels that ope
 **Modul R** is currently being rolled out incrementally, replacing legacy applications at the author's current work. With a QA resource team, a team of javascript developer colleagues, and being used on very high traffic websites -- the author hopes to achieve further optimizations to the code through rigorous testing and application.
 
 Please, any suggestions or recommendations are most welcome: hmabesa@gmail.com
-
-
