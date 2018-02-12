@@ -4,7 +4,7 @@ Documenting official stable release builds here.
 
 - **v1.3.0**
   - release date: 02/12/2018
-  - added: require().then()
+  - added: `.then()` method for `require()`
   - documentation: [noted at Modulr.define documentation](https://github.com/modulr-framework/modulr-js/wiki/Require)
 
 - **v1.2.5**
