@@ -17,7 +17,7 @@ This can also help during [[Optimization]] to include specific files in your agg
 
 ### `Modulr.setReady()`
 
-  You can use this to execute Modulr `ready` state prior to the DOM ready event. Useful if you want to execute inline, at the bottom of your `<body>` tag.
+  You can use this to execute Modulr `ready` state prior to the window load event. Useful if you want to execute inline, at the bottom of your `<body>` tag.
 
 ### `Instance.loadPackage([packages], [callback])`
 
@@ -65,13 +65,21 @@ The value of the `xxxxxx` in the example is a generated timestamp using your bro
 
 ### `Modulr.setExecuteListener()`
 
-When you need Modulr to execute after a certain condition. By default Modulr will execute on document ready, this is useful if you have scripts that needed to run first, post-document ready.
+When you need Modulr to execute after a certain condition. By default Modulr will execute on window load, this is useful if you have scripts that needed to run first, post-window loaded.
 
 ```js
 // example
 Modulr.setExecuteListener(function(execute){
-	window.addEventListener('load', function(){
-	    execute();
-    }, false);
+    alert('execute stuff after window.load');
 });
 ```
+
+### `Modulr.loadScript()`
+
+Use Modulr's script loader.
+
+```js
+// example
+Modulr.loadScript('[script source]', function(){
+    alert('script loaded!');
+});
