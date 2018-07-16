@@ -1,6 +1,6 @@
 # Modul R
 
-**Latest Stabe/Release version `v1.3.0`:** [`modulr.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.min.js) | [[Release Notes]]
+**Latest Stabe/Release version `v2.0.1`:** [`modulr.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.js) | [`modulr.min.js`](https://raw.githubusercontent.com/modulr-framework/modulr-js/master/js/modulr.min.js) | [[Release Notes]]
 
 
 
