@@ -1,6 +1,11 @@
 # Release Notes
 
 Documenting official stable release builds here.
+- **v2.0.1**
+  - release date: 0716/2018
+  - removed `setMasterLoaded()`
+  - using window.load instead of document.ready for ready state
+  - added api method `loadScript()` [documentation](https://github.com/modulr-framework/modulr-js/wiki/Helpers#modulrloadscript)
 
 - **v1.3.0**
   - release date: 02/12/2018
