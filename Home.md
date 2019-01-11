@@ -1,6 +1,6 @@
 # Modul R
 
-**Latest Stabe/Release version `v2.0.2`:** [`modulr.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.2/js/modulr.js) | [`modulr.min.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.2/js/modulr.min.js) | [`modulr.scope.min.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.2/js/modulr.scope.min.js) | [[Release Notes]]
+**Latest Stabe/Release version `v2.0.3`:** [`modulr.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.3/js/modulr.js) | [`modulr.min.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.3/js/modulr.min.js) | [`modulr.scope.min.js`](https://github.com/modulr-framework/modulr-js/blob/v2.0.3/js/modulr.scope.min.js) | [[Release Notes]]
 
 
 
