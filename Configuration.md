@@ -80,6 +80,15 @@ shim: {
 
 **(optional)** Execute code prior to running the instance. This is useful for running asynchronous executions before using the instance.
 
+```js
+preProcess: function(instance, done) {
+    // do some async code here
+
+    // must execute done function argument to continue instance instantiation
+    done();
+}
+```
+
 ### `packages`
 
 **(optional)** Define other **Modul R** packages by referencing their bootstrap files.
