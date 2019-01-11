@@ -76,6 +76,10 @@ shim: {
 
 **A:** Only one instance of the shimmed file is loaded. Once the file is loaded, it will be used by all the other packages. And in an event where multiple bootstraps are executing while the file is still loading, a queue will handle the subsequent requests.
 
+### `preProcess`
+
+**(optional)** Execute code prior to running the instance. This is useful for running asynchronous executions before using the instance.
+
 ### `packages`
 
 **(optional)** Define other **Modul R** packages by referencing their bootstrap files.
