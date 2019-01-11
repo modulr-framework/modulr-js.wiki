@@ -1,6 +1,11 @@
 # Release Notes
 
-Documenting official stable release builds here.
+Documenting official stable release builds here.    
+
+- **v2.0.3**
+  - Add `preProcess` configuration - for use when you need to execute a general code prior to using the instance
+  - [changelog](https://github.com/modulr-framework/modulr-js/pull/7)
+
 - **v2.0.2**
   - Adding an alternative version for use on private variable scoping applications instead of attaching to the window scope [changelog](https://github.com/modulr-framework/modulr-js/commit/69e8eb4bd96c3a5b6292df30773682d217ccbb12)
 
