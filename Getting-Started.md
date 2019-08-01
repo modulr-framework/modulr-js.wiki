@@ -25,11 +25,3 @@ basic/
          - main.js         			   
      - bootstrap.js         
 ```
-
-Check out the `demo/js/package` for an example of creating multiple packages @ [https://github.com/modulr-framework/modulr-js/tree/master/demo/js/package](https://github.com/modulr-framework/modulr-js/tree/master/demo/js/package):
-
-![](https://github.com/modulr-framework/modulr-js/blob/master/img/multiple-packages-structure.png)
-
-From this demo sample, there are 3 separate packages: `globals`, `plugins`, and `site`.
-
-Also, _packages do not need to be on the same folder level, they can be anywhere_. This is just for demo purposes.
